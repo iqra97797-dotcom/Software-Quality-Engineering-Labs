@@ -1,0 +1,4 @@
+Initial state (is_selected): False
+After 1st click (is_selected): True
+After 2nd click (is_selected): False
+Returned to initial state: True

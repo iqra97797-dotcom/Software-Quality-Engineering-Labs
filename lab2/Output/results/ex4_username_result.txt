@@ -1,3 +1,0 @@
-Found username by ID: input
-Found username by NAME: username
-Found username by CSS_SELECTOR: username

@@ -1,0 +1,6 @@
+JS Alert text: I am a JS Alert
+Result after JS Alert: You successfully clicked an alert
+JS Confirm text: I am a JS Confirm
+Result after JS Confirm dismiss: You clicked: Cancel
+JS Prompt text: I am a JS prompt
+Result after JS Prompt: You entered: Iqra Lab 3

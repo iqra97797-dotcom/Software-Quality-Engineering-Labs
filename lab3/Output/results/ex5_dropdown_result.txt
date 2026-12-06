@@ -1,0 +1,5 @@
+Total options: 3
+All options: ['Please select an option', 'Option 1', 'Option 2']
+Initial selected option: Please select an option
+After select_by_value('1'): Option 1
+After select_by_visible_text('Option 2'): Option 2
