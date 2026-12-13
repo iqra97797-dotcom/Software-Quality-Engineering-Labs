@@ -1,0 +1,15 @@
+﻿F
+======================================================================
+FAIL: test_intentional_title_mismatch (__main__.FailureTimestampScreenshotTest.test_intentional_title_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\TECH TREASURE\OneDrive\Desktop\lab1\Software-Quality-Engineering-Labs\lab6\Tasks\Task-03\failure_screenshot_test.py", line 33, in test_intentional_title_mismatch
+    self.assertIn("NonExistentExpectedTitle", self.driver.title)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NonExistentExpectedTitle' not found in 'Selenium'
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 1 test in 11.744s
+System.Management.Automation.RemoteException
+FAILED (failures=1)
+Failure screenshot saved -> C:\Users\TECH TREASURE\OneDrive\Desktop\lab1\Software-Quality-Engineering-Labs\lab6\Output\screenshots\failure_title_mismatch_20261213_162517.png
