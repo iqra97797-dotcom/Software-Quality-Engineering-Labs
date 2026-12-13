@@ -1,0 +1,5 @@
+notanemail -> Please match the requested format.
+missing@ -> Please match the requested format.
+@nodomain.com -> Please match the requested format.
+user@.com -> Please match the requested format.
+Valid: test@example.com
